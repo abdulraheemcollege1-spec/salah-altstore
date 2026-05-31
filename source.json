@@ -8,7 +8,7 @@
   "apps": [
     {
       "name": "Salah",
-      "bundleIdentifier": "Salah.salah",
+      "bundleIdentifier": "Salah.Salah",
       "developerName": "Abdulraheem",
       "subtitle": "Beautiful prayer times",
       "localizedDescription": "Salah helps you check daily prayer times with a calm, simple interface for Fajr, Dhuhr, Asr, Maghrib, and Isha.",
